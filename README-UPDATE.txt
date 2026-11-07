@@ -1,0 +1,1 @@
+Updated portfolio: 30 Late for Class pages, 116 Penalty pages, 8 scanned traditional-art pages added. Existing arrow navigation and styling preserved. Upload the contents of storyboard-portfolio to the repository root using GitHub Desktop, commit and push.
